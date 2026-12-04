@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="18" viewBox="0 0 1200 18" role="img" aria-label="Animated blue purple teal gradient divider">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#2563eb"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#14b8a6"/></linearGradient><style>.flow{stroke-dasharray:120 40;animation:move 8s linear infinite}@keyframes move{to{stroke-dashoffset:-640}}</style></defs>
+<path d="M4 9 H1196" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<path class="flow" d="M4 9 H1196" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+</svg>

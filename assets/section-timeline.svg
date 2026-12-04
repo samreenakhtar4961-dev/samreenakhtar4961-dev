@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-label="Career Timeline">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/><stop offset="52%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 30px system-ui, -apple-system, Segoe UI, sans-serif; fill: #f8fafc; }
+      .sub { font: 14px system-ui, -apple-system, Segoe UI, sans-serif; fill: #cbd5e1; }
+      .glow { animation: pulse 3s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity:.65 } 50% { opacity:1 } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="98" rx="18" fill="#0b1220" stroke="#334155"/>
+  <rect class="glow" x="1" y="1" width="7" height="98" rx="4" fill="url(#g)"/>
+  <text class="title" x="32" y="47">Career Timeline</text>
+  <text class="sub" x="33" y="72">Education milestones</text>
+</svg>

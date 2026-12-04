@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Education timeline showing F.Sc. Pre-Engineering at Punjab Group of Colleges and ongoing BS Software Engineering at Virtual University; dates were not provided">
+<defs><linearGradient id="g"><stop stop-color="#2563eb"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+<style>.h{font:700 20px system-ui,sans-serif;fill:#f8fafc}.s{font:14px system-ui,sans-serif;fill:#cbd5e1}.line{stroke-dasharray:12 8;animation:dash 12s linear infinite}@keyframes dash{to{stroke-dashoffset:-200}}</style></defs>
+<rect x="1" y="1" width="998" height="218" rx="18" fill="#0b1220" stroke="#334155"/>
+<path class="line" d="M80 105 H920" stroke="url(#g)" stroke-width="5" fill="none"/>
+<g><circle cx="250" cy="105" r="13" fill="#3b82f6"/><rect x="80" y="28" width="340" height="58" rx="12" fill="#17243b" stroke="#475569"/><text class="h" x="100" y="53">F.Sc. Pre-Engineering</text><text class="s" x="100" y="73">Punjab Group of Colleges · Year not provided</text></g>
+<g><circle cx="750" cy="105" r="13" fill="#14b8a6"/><rect x="580" y="128" width="340" height="62" rx="12" fill="#17243b" stroke="#475569"/><text class="h" x="600" y="154">BS Software Engineering</text><text class="s" x="600" y="175">Virtual University · In progress</text></g>
+</svg>
